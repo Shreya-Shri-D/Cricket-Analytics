@@ -55,5 +55,5 @@ Plots open in the **R graphics device**; `View()` opens data frames in RStudio w
 - Batting regression summary printed as **STRIKERATE** and **RUNS** (not “MATCHES”), matching `lm(AVERAGE ~ STRIKERATE + RUNS, ...)`.
 - Bowling trend plots use **distinct** year/avg variables inside helpers so earlier batting objects are not overwritten.
 - IPL **batting** top 3 uses **highest** numeric averages; **bowling** uses **lowest** averages (better bowling figures).
-# Cricket-Analytics
+
 # Cricket-Analytics
